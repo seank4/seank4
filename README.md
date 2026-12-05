@@ -12,6 +12,7 @@ I am a recent college graduate with a degree in cybersecurity and information as
 | Skill                                        | Project       |
 |-----------------------------------------------|----------------------------|
 | SIEM and Log Analysis        |[Azure SIEM](https://github.com/seank4/Azure-SIEM)|
+| AI Security and Governance |[Aegis AI](https://github.com/seank4/aegis-ai-portfolio#60-second-demo)|
 | Data Analysis and Visualization |[Premier League Dashboard](https://github.com/seank4/Premier-League-Analytics-Dashboard)|
 | AI Prediction Model       | In Progress|
 | In Progress     | In Progress|
